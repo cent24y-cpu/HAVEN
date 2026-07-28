@@ -1,0 +1,10 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+rifatacademy.com	TRUE	/	FALSE	1999999999	_lscache_vary	40831a602927780878c24fff6b64b3af
+rifatacademy.com	TRUE	/	FALSE	1999999999	SESSnsl	nsl6a6792d71e85d1.97356490
+rifatacademy.com	TRUE	/	FALSE	1999999999	PHPSESSID	vst7em87c9bgommm9okcoth8lb
+rifatacademy.com	TRUE	/	FALSE	1999999999	woocommerce_items_in_cart	1
+rifatacademy.com	TRUE	/	FALSE	1999999999	wp_woocommerce_session_4df91ba842a04e4edecb636860fcd0a5	t_2d2753dbfb7ea974a9112ab9f59956%7C1785345525%7C1785259125%7C%24generic%24dQxVhBqNsRcqxZS0FZsQBhghczR1yTfAR6AhFpE7
+rifatacademy.com	TRUE	/	FALSE	1999999999	woocommerce_cart_hash	fdbc80788fcac65f587120124d21a6f7
+rifatacademy.com	TRUE	/	FALSE	1999999999	wordpress_test_cookie	WP%20Cookie%20check
+
